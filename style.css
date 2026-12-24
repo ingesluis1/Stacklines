@@ -156,7 +156,7 @@ a:focus-visible,
   align-items: center;
   padding: 6px 0;
 }
-.logo img { display: block; height: 32px; width: auto; }
+.logo img { display: block; height: 30px; width: auto; }
 
 .nav ul {
   list-style: none;
