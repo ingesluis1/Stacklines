@@ -1,0 +1,17 @@
+{
+  // Zelfde instellingen als Cloudflare zelf genereerde, plus not_found_handling:
+  // zonder die regel geeft een onbekend adres een lege pagina in plaats van 404.html.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "stacklines",
+  "compatibility_date": "2026-07-10",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
