@@ -154,23 +154,9 @@ a:focus-visible,
 .logo {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  font-weight: 800;
-  font-size: 1.25rem;
-  letter-spacing: -0.02em;
-  color: var(--color-primary);
   padding: 6px 0;
 }
-.logo:hover { color: var(--color-primary); }
-.logo-mark {
-  display: inline-grid;
-  place-items: center;
-  width: 32px; height: 32px;
-  background: var(--color-primary);
-  color: #fff;
-  border-radius: 8px;
-}
-.logo-mark svg { width: 18px; height: 18px; }
+.logo img { display: block; height: 32px; width: auto; }
 
 .nav ul {
   list-style: none;

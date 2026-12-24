@@ -344,7 +344,7 @@
      styling in style.css. */
   const SPEED = { type: 34, start: 650, afterType: 550, think: 1500, hold: 4200 };
 
-  const MARK = '<svg width="16" height="16" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="3" rx="1.5" fill="#f0560f"/><rect x="3" y="10.5" width="10" height="3" rx="1.5" fill="#ff9a4d"/><rect x="3" y="16" width="14" height="3" rx="1.5" fill="#f7efe2"/></svg>';
+  const MARK = '<svg width="22" height="22" viewBox="8 8 48 48" fill="none" stroke="#f97316"><path d="M45 15H22Q15 15 15 22V25Q15 32 22 32H42Q49 32 49 39V42Q49 49 42 49H19" stroke-width="4.5" stroke-linecap="round"/><g fill="#f97316" stroke="none"><circle cx="47" cy="15" r="6"/><circle cx="17" cy="49" r="6"/></g><circle cx="32" cy="32" r="5" fill="#2a1612" stroke-width="3.5"/></svg>';
 
   // "Denkt"-balkje; label verschilt per scenario (zie scene.think).
   const thinking = (label) =>
